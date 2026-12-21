@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生殖腔_生殖腔结构与功能_生殖器官解剖科普</title>
+<meta name="description" content="生殖腔科普专题：系统介绍生殖腔的解剖结构、生理功能、临床意义与发育过程，涵盖生殖腔相关术语解析与健康知识。">
+<meta name="keywords" content="生殖腔,生殖腔结构,生殖腔功能,生殖腔解剖,生殖器官科普">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f6f6b'/><circle cx='50' cy='46' r='20' fill='%23f4a261'/><rect x='44' y='62' width='12' height='22' rx='6' fill='%23f4a261'/></svg>">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#14504d;
+  --brand-light:#e6f2f1;
+  --accent:#f4a261;
+  --accent-soft:#fdf1e3;
+  --ink:#1c2b2a;
+  --muted:#55696a;
+  --line:#d9e6e5;
+  --bg:#f6fbfb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(20,80,77,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,251,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.35rem;color:var(--brand-dark);letter-spacing:.02em;}
+.logo-mark{width:2.2rem;height:2.2rem;border-radius:.7rem;background:linear-gradient(135deg,var(--brand),#3ba39d);display:grid;place-items:center;color:#fff;font-size:1.1rem;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:.7rem;
+  padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+.nav{margin:0;padding:0;list-style:none;display:flex;gap:.35rem;flex-wrap:wrap;align-items:center;}
+.nav a{padding:.5rem .8rem;border-radius:.7rem;font-size:.95rem;color:var(--ink);font-weight:600;transition:.25s;}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav a:focus-visible{background:var(--accent-soft);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(244,162,97,.28),transparent 60%),
+    radial-gradient(700px 340px at 5% 0%,rgba(31,111,107,.16),transparent 65%),
+    linear-gradient(180deg,#eef7f6,#f6fbfb);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:.3rem 0 1rem;color:var(--brand-dark);}
+.hero p{color:var(--muted);font-size:1.05rem;margin:0 0 1.6rem;}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#8a4d12;border-radius:999px;padding:.28rem .9rem;font-size:.85rem;font-weight:700;letter-spacing:.05em;}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.4rem;border-radius:999px;
+  font-weight:700;border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-media{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* 区块通用 */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.2rem 0 .6rem;color:var(--brand-dark);}
+.section-head p{color:var(--muted);margin:0;}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.2rem .75rem;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(20,80,77,.14);border-color:#b9d6d4;}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--muted);font-size:.96rem;}
+.card .ico{width:2.6rem;height:2.6rem;border-radius:.85rem;background:var(--brand-light);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.8rem;}
+
+/* 图卡 */
+.media-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.media-card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(20,80,77,.14);}
+.media-card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.media-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.media-card:hover .thumb img{transform:scale(1.06);}
+.media-card .body{padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.media-card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{background:var(--accent-soft);color:#8a4d12;border-radius:999px;padding:.05rem .6rem;font-weight:700;}
+.media-card h3{margin:0;font-size:1.05rem;color:var(--brand-dark);}
+.media-card p{margin:0;font-size:.9rem;color:var(--muted);}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.6rem;}
+.elike,.efav{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:.2s;font-weight:600;
+}
+.elike:hover,.efav:hover{border-color:var(--brand);color:var(--brand);}
+.elike.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.efav.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4d12;}
+
+/* 筛选 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.9rem;cursor:pointer;color:var(--muted);font-weight:600;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 260px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-note{font-size:.88rem;color:var(--muted);min-height:1.4em;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.6rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.05rem;color:var(--brand-dark);}
+.timeline p{margin:0;color:var(--muted);font-size:.95rem;}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:620px;}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line);}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;}
+tbody tr:hover{background:#f9fdfd;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4fbfb;}
+.faq-q .arrow{transition:transform .3s;color:var(--brand);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--muted);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem;}
+
+/* 数据/引用 */
+.quote{
+  background:linear-gradient(135deg,#eef7f6,#fdf6ed);border-left:5px solid var(--accent);
+  border-radius:0 var(--radius) var(--radius) 0;padding:1.4rem 1.6rem;color:var(--brand-dark);font-size:1.02rem;
+}
+.quote cite{display:block;margin-top:.6rem;font-size:.85rem;color:var(--muted);font-style:normal;}
+
+/* 订阅/评论 */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+.field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1rem;}
+.field label{font-size:.9rem;font-weight:700;color:var(--brand-dark);}
+.field input,.field textarea{
+  border:1px solid var(--line);border-radius:.8rem;padding:.7rem .9rem;font-size:.95rem;font-family:inherit;
+  background:#fbfefe;color:var(--ink);
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15);}
+.comment-list{list-style:none;padding:0;margin:1.2rem 0 0;display:flex;flex-direction:column;gap:.9rem;}
+.comment-list li{background:#f8fcfc;border:1px solid var(--line);border-radius:.9rem;padding:.9rem 1rem;}
+.comment-list strong{color:var(--brand-dark);font-size:.92rem;}
+.comment-list p{margin:.2rem 0 0;font-size:.92rem;color:var(--muted);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(20,80,77,.3);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+/* 页脚 */
+.site-footer{background:#123c3a;color:#cfe3e1;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#cfe3e1;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fc0bd;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.8rem;gap:.25rem;
+    box-shadow:0 12px 26px rgba(20,80,77,.12);display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{display:block;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2rem;}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1rem;}
+  .btn{width:100%;justify-content:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"生殖腔科普",
+  "url":"https://www.shengzhiquang.example/",
+  "description":"生殖腔科普专题：系统介绍生殖腔的解剖结构、生理功能、临床意义与发育过程。",
+  "inLanguage":"zh-CN",
+  "about":{"@type":"Thing","name":"生殖腔"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shengzhiquang.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a href="#main" style="position:absolute;left:-9999px;">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark" aria-hidden="true">腔</span>生殖腔</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="primaryNav">
+        <li><a href="#intro">概念概述</a></li>
+        <li><a href="#structure">结构分区</a></li>
+        <li><a href="#function">生理功能</a></li>
+        <li><a href="#topics">专题文章</a></li>
+        <li><a href="#development">发育脉络</a></li>
+        <li><a href="#compare">术语对照</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">留言互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">解剖科普 · 生殖腔专题</span>
+        <h1>生殖腔：理解结构、功能与发育的关键窗口</h1>
+        <p>生殖腔是胚胎发育过程中泌尿生殖系统与消化道末端交汇的重要腔道结构，它以简洁而精妙的区域分布，连接着泌尿、生殖与排泄三条通路。本专题从结构分区、生理机制、发育时间线到临床解剖意义，系统梳理生殖腔相关知识，帮助读者建立清晰、可验证的认知框架。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#structure">查看结构分区</a>
+          <a class="btn btn-ghost" href="#topics">阅读专题文章</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>8</b><span>结构分区解析</span></div>
+          <div class="stat"><b>12</b><span>专题知识卡片</span></div>
+          <div class="stat"><b>6</b><span>发育阶段节点</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=70" alt="科研人员使用显微设备观察生殖腔相关组织切片的教学场景" width="1000" height="640" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- 概念概述 -->
+  <section id="concept">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">概念概述</span>
+        <h2>什么是生殖腔</h2>
+        <p>在人体胚胎学中，生殖腔通常指泄殖腔被尿直肠隔分隔后形成的、位于前方的尿生殖窦及其衍生的腔内空间。它是泌尿系统与生殖系统排泄管开口的共同通道，也是理解先天发育异常、性别分化与泌尿生殖解剖的重要切入点。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>位置与毗邻</h3>
+          <p>生殖腔位于躯干下端、盆腔与会阴交界处，向上连接膀胱颈部与生殖管道，后壁与直肠相邻，两侧为生殖腔侧壁与盆底肌群提供支撑。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔬</div>
+          <h3>组织学特征</h3>
+          <p>腔面被覆移行上皮与复层扁平上皮，取决于具体区段与个体发育状况；上皮下为疏松结缔组织与丰富的毛细血管网，具有分泌与屏障的双重角色。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>发育来源</h3>
+          <p>生殖腔主要源自内胚层衬里的泄殖腔前部，在胚胎第4至第7周随尿直肠隔的生长而被分隔，同时接受中肾管与副中肾管末端的汇入。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚖️</div>
+          <h3>解剖学意义</h3>
+          <p>生殖腔是判定性别分化方向、理解泌尿道与生殖道交汇关系的标志性结构，对理解窦道、瘘管及部分先天畸形的发生学基础具有直接帮助。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧪</div>
+          <h3>研究价值</h3>
+          <p>在生殖生物学与发育毒理学研究中，生殖腔形态测量常被用作评估胚胎发育速度与激素环境影响的敏感指标之一。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📘</div>
+          <h3>学习建议</h3>
+          <p>建议将生殖腔与尿直肠隔、尿生殖窦、苗勒管等术语放在同一张时间轴图中对照记忆，能显著降低解剖名词混淆带来的理解偏差。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结构分区 -->
+  <section id="structure" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">结构分区</span>
+        <h2>生殖腔的主要分区与边界</h2>
+        <p>生殖腔并非单一均匀的管道，而是由不同来源、不同上皮类型与不同功能取向的区段组成。按自上而下、由内向外的方式，可划分为以下主要部分。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="media-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=900&q=70" alt="医学教学中展示生殖腔分区模型的示意场景" loading="lazy" width="900" height="560">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="chip">上区段</span><span>膀胱颈与生殖腔交界</span></div>
+            <h3>近端区：膀胱颈与生殖腔交界</h3>
+            <p>该区域是尿液排出通道与生殖腔相连的门户，管壁平滑肌较厚，括约机制与尿道内括约肌协同工作，在维持控尿与屏障功能中承担第一道把关作用。</p>
+          </div>
+        </article>
+        <article class="media-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=70" alt="盆腔解剖图谱中生殖腔中段的结构标注" loading="lazy" width="900" height="560">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="chip">中区段</span><span>生殖管道开口</span></div>
+            <h3>中段区：生殖管道开口汇入</h3>
+            <p>中段是生殖管道（输精管或子宫阴道来源管道）与生殖腔的连接点，也是胚胎发育中定位畸形风险较高的区域，其形态与开口位置直接决定了两套系统的交通方式。</p>
+          </div>
+        </article>
+        <article class="media-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=70" alt="实验室中对生殖腔远端组织样本进行显微镜观察" loading="lazy" width="900" height="560">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="chip">远区段</span><span>会阴部开口</span></div>
+            <h3>远端区：向会阴的开口</h3>
+            <p>远端区向体表延续，是生殖腔与外界的沟通界面。其上皮由移行上皮逐渐向复层扁平上皮过渡，屏障要求更高，同时分布有丰富的神经末梢与感觉感受器。</p>
+          </div>
+        </article>
+        <article class="media-card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=70" alt="解剖学课堂展示生殖腔侧壁与盆底支撑结构" loading="lazy" width="900" height="560">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="chip">侧壁</span><span>盆底支撑</span></div>
+            <h3>侧壁与盆底支撑系统</h3>
+            <p>生殖腔侧壁由盆筋膜与提肛肌群共同围成，形成具有弹性的承托结构。该系统的完整性对生殖腔的空间稳定性及压力传导至关重要，也是评估盆底功能的核心解剖基础。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生理功能 -->
+  <section id="function">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">生理功能</span>
+        <h2>生殖腔在生理活动中的多重角色</h2>
+        <p>生殖腔的生理意义可归纳为通道、屏障、分泌与感应四个方面，四者相互配合，共同维持泌尿生殖区域的稳态。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card"><div class="ico" aria-hidden="true">🚪</div><h3>通道功能</h3><p>作为尿液排出的必经之路，生殖腔确保排尿过程顺畅且受控，避免逆流与滞留。</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">🛡️</div><h3>屏障功能</h3><p>黏膜上皮与黏液层构成物理与化学屏障，减少外界微生物沿生殖腔上行侵袭的风险。</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">💧</div><h3>分泌功能</h3><p>生殖腔黏膜下腺体分泌适量黏液，既润滑腔面，也参与局部免疫因子的分布。</p></article>
+        <article class="card"><div class="ico" aria-hidden="true">📡</div><h3>感应功能</h3><p>丰富的神经分布使生殖腔能够感知压力、摩擦与温度变化，参与反射性调控。</p></article>
+      </div>
+      <div class="quote" style="margin-top:1.8rem">
+        “把生殖腔理解为一条单纯的管道，会低估它在发育与功能上的复杂性；它更像一个动态的交叉口，承担着多套系统的接口工作。”
+        <cite>—— 生殖腔专题编辑组</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题文章 -->
+  <section id="topics" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">专题文章</span>
+        <h2>生殖腔知识卡片与阅读筛选</h2>
+        <p>以下内容围绕生殖腔的解剖、发育、临床与研究四个方向整理。你可以通过关键词检索或标签筛选，快速定位感兴趣的条目。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="topicSearch" placeholder="搜索：例如 尿生殖窦、苗勒管、发育时间线" aria-label="搜索专题文章">
+        <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+      </div>
+      <p class="search-note" id="searchNote" aria-live="polite"></p>
+
+      <div class="filters" id="filters" role="group" aria-label="文章标签筛选">
+        <button class="filter-btn active" data-cat="all" type="button">全部</button>
+        <button class="filter-btn" data-cat="anatomy" type="button">解剖</button>
+        <button class="filter-btn" data-cat="development" type="button">发育</button>
+        <button class="filter-btn" data-cat="clinic" type="button">临床</button>
+        <button class="filter-btn" data-cat="research" type="button">研究</button>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="media-card topic" data-cat="anatomy" data-keywords="尿生殖窦 解剖 分区">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?auto=format&fit=crop&w=800&q=70" alt="解剖模型上生殖腔与尿生殖窦的位置关系" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">解剖</span><span>2026-11-18</span></div>
+            <h3>尿生殖窦与生殖腔的边界如何划分</h3>
+            <p>不少读者会把尿生殖窦与生殖腔混为一谈。本文用三段式划分法，说明两者在胚胎来源与成人结构上的对应关系。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="36">👍 <span>36</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="development" data-keywords="发育时间线 尿直肠隔 胚胎">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&w=800&q=70" alt="胚胎发育时间线示意图与生殖腔形成阶段的对应标注" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">发育</span><span>2026-11-12</span></div>
+            <h3>胚胎第4至第7周：生殖腔如何被“分开”</h3>
+            <p>尿直肠隔自头端向尾端推进，将泄殖腔分隔为腹侧的尿生殖窦与背侧的肛直肠管，这一过程决定了生殖腔的最终形态。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="41">👍 <span>41</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="clinic" data-keywords="临床 瘘管 先天畸形">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=70" alt="医生查看生殖腔相关影像检查资料的场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">临床</span><span>2026-11-05</span></div>
+            <h3>生殖腔区段异常与常见瘘管的解剖思路</h3>
+            <p>从结构分区出发理解瘘管走向，比单纯记忆病名更有效。本文梳理三类常见交通异常的解剖定位方法。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="28">👍 <span>28</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="research" data-keywords="研究 形态测量 实验室">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=70" alt="实验室内对生殖腔形态进行测量记录的研究场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">研究</span><span>2026-10-29</span></div>
+            <h3>生殖腔形态测量在发育研究中的用法</h3>
+            <p>腔长、腔径与开口位置三项参数常用于评估发育节奏；文章介绍了参数选取的常见考量与误差来源。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="19">👍 <span>19</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="anatomy" data-keywords="盆底 支撑 侧壁 解剖">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=800&q=70" alt="展示盆底支撑结构与生殖腔侧壁关系的解剖图" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">解剖</span><span>2026-10-21</span></div>
+            <h3>生殖腔侧壁与盆底支撑：一组协同结构</h3>
+            <p>侧壁的弹性与盆底的承托构成“壁—底”协同系统，本文以层次图方式拆解其毗邻关系与力学特征。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="33">👍 <span>33</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="development" data-keywords="苗勒管 副中肾管 性别分化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=800&q=70" alt="苗勒管与生殖腔连接处的教学示意图" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">发育</span><span>2026-10-14</span></div>
+            <h3>苗勒管末端如何与生殖腔完成对接</h3>
+            <p>副中肾管尾端的融合与退化是性别分化的重要环节，其与生殖腔上皮的对接方式影响后续腔内结构形态。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="47">👍 <span>47</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="clinic" data-keywords="黏膜 屏障 护理 临床">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=70" alt="生殖腔黏膜屏障相关的临床护理讲解场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">临床</span><span>2026-10-07</span></div>
+            <h3>黏膜屏障视角下的生殖腔健康要点</h3>
+            <p>上皮完整性与局部微环境稳定是屏障功能的核心，本文从黏液层、酸碱度与菌群三个层面展开说明。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="24">👍 <span>24</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="research" data-keywords="影像 三维重建 研究">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=70" alt="医学影像屏幕上的生殖腔三维重建画面" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">研究</span><span>2026-09-26</span></div>
+            <h3>三维重建如何呈现生殖腔的空间走向</h3>
+            <p>相比二维切片，三维重建更利于理解腔道弯曲与开口角度。文章对比了三种常见重建方法的适用场景。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="17">👍 <span>17</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card topic" data-cat="anatomy" data-keywords="上皮 组织学 移行">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=70" alt="生殖腔上皮类型过渡的组织学切片观察" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="chip">解剖</span><span>2026-09-19</span></div>
+            <h3>生殖腔上皮的过渡带：形态与功能的切换</h3>
+            <p>从移行上皮到复层扁平上皮的过渡并非突变，而是有梯度的重塑过程，理解过渡带有助于解释局部易感差异。</p>
+            <div class="card-actions">
+              <button class="elike" type="button" data-n="22">👍 <span>22</span></button>
+              <button class="efav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 发育脉络 -->
+  <section id="development">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">发育脉络</span>
+        <h2>生殖腔形成的六个关键阶段</h2>
+        <p>从泄殖腔到成形的生殖腔，形态变化集中在胚胎早期。以下时间线以周为单位，概括各阶段最具辨识度的变化节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第3—4周：泄殖腔初成</h3>
+          <p>后肠末端膨大形成泄殖腔，此时尿路、生殖管道与消化道末端尚未分离，是生殖腔发生学上的起点。</p>
+        </li>
+        <li>
+          <h3>第4—5周：尿直肠隔出现</h3>
+          <p>间充质向尾端增生形成尿直肠隔，开始将泄殖腔分为腹侧与背侧两部分，分隔的完整性直接影响后续发育。</p>
+        </li>
+        <li>
+          <h3>第5—6周：尿生殖窦成形</h3>
+          <p>腹侧部分形成尿生殖窦，其上部与膀胱相接，中部接纳中肾管末端，下部向体表延伸，构成生殖腔的雏形。</p>
+        </li>
+        <li>
+          <h3>第6—7周：管道汇入与对接</h3>
+          <p>生殖管道末端开口于生殖腔后壁，形成纵横排列的开口格局；上皮在此发生局部增生与重塑。</p>
+        </li>
+        <li>
+          <h3>第7—8周：形态趋于稳定</h3>
+          <p>生殖腔分区逐渐清晰，侧壁与盆底间充质致密化，腔径与长度进入相对稳定的增长轨道。</p>
+        </li>
+        <li>
+          <h3>出生后：持续重塑</h3>
+          <p>随激素环境与功能需求变化，上皮类型与腺体分布继续发生适应性调整，直至进入稳定状态。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 术语对照 -->
+  <section id="compare" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">术语对照</span>
+        <h2>生殖腔相关术语速查表</h2>
+        <p>下表汇总了学习生殖腔时高频出现的一组术语，并给出它们与生殖腔的关系及常见混淆点提示。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>术语</th><th>与生殖腔的关系</th><th>常见混淆点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>泄殖腔</td><td>生殖腔的前身，三者共用的原始腔室</td><td>不是生殖腔的同义词，范围更广</td></tr>
+            <tr><td>尿直肠隔</td><td>分隔泄殖腔、塑造生殖腔的关键结构</td><td>分隔不全可导致交通异常</td></tr>
+            <tr><td>尿生殖窦</td><td>生殖腔的胚胎学对应区段</td><td>易与成人结构直接等同</td></tr>
+            <tr><td>中肾管</td><td>末端开口于生殖腔中段</td><td>与副中肾管命运不同</td></tr>
+            <tr><td>副中肾管</td><td>尾端与生殖腔后壁对接</td><td>融合过程影响腔内形态</td></tr>
+            <tr><td>生殖腔侧壁</td><td>围成腔室、提供弹性支撑</td><td>与盆底结构界限需分层理解</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于生殖腔的高频疑问</h2>
+        <p>以下问题来自读者留言与检索词整理，回答聚焦概念澄清与学习路径建议。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生殖腔与尿生殖窦是同一个结构吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>它们关系密切但并不等同。尿生殖窦是胚胎期泄殖腔被分隔后形成的腹侧部分，而生殖腔通常指这一结构在解剖与功能意义上所对应的腔道空间。学习中宜将前者视为发育阶段的名称，后者视为贯穿发育与成人解剖的整体概念。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生殖腔的分隔过程出错会带来哪些发育影响？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>尿直肠隔推进不全或方向异常，可能导致生殖腔与消化道末端之间保留异常交通，或使生殖腔分区界限模糊。临床解剖中常见的一类表现是腔道之间出现瘘性交通，其定位往往需要回到分隔发生的位置来判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">学习生殖腔解剖，最推荐从哪一部分入手？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议先建立分区意识，即近端、中段、远端三段各自连接什么系统，再补充上皮类型与支撑结构。分区清楚后，术语和发育节点就能挂靠到空间位置上，记忆负担会明显下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">生殖腔黏膜屏障为什么值得单独讨论？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>因为该区域同时处在上皮类型过渡、外界暴露与管道交汇的位置，屏障的完整性直接关系到局部稳态。理解黏液层、上皮连接与局部菌群的相互关系，能帮助把形态学知识与实际功能联系起来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三维影像对理解生殖腔有什么特别作用？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>生殖腔的形态特点包括弯曲走向与多开口关系，二维断层容易造成空间判断偏差。三维重建能够直观呈现腔道弯曲、开口角度与侧壁厚度分布，对教学讲解和术前路径规划都更有帮助。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 留言互动 -->
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">留言互动</span>
+        <h2>分享你的学习笔记</h2>
+        <p>如果你在阅读生殖腔相关内容时遇到概念疑问，或者想补充一个自己整理的结构图解，欢迎在此留言。我们会挑选典型问题补充进后续更新。</p>
+      </div>
+      <div class="grid grid-2">
+        <form class="panel" id="commentForm" novalidate>
+          <div class="field">
+            <label for="cName">称呼</label>
+            <input id="cName" name="name" type="text" placeholder="例如：医学生小林" required>
+          </div>
+          <div class="field">
+            <label for="cText">你的笔记或问题</label>
+            <textarea id="cText" name="text" rows="4" placeholder="想了解生殖腔的哪一部分？" required></textarea>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <button class="btn btn-primary" type="submit">提交留言</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </form>
+        <div class="panel">
+          <h3 style="margin-top:0;color:var(--brand-dark)">最新留言</h3>
+          <ul class="comment-list" id="commentList">
+            <li><strong>周同学</strong><p>时间线那部分很清晰，尤其是第6—7周的对接描述，帮我理清了开口位置。</p></li>
+            <li><strong>林医生</strong><p>术语对照表很实用，建议再补充一下分隔异常与瘘性交通的对应关系。</p></li>
+            <li><strong>陈老师</strong><p>把生殖腔侧壁和盆底写成协同系统，这个角度在课堂上讲起来效果好多了。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:.6rem"><span class="logo-mark" aria-hidden="true">腔</span>生殖腔</div>
+        <p style="margin:.2rem 0 0;font-size:.9rem;color:#a9c9c6">生殖腔科普专题，专注解剖结构、生理功能与发育脉络的系统性整理，内容仅用于学习参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">概念概述</a></li>
+          <li><a href="#structure">结构分区</a></li>
+          <li><a href="#function">生理功能</a></li>
+          <li><a href="#development">发育脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题内容</h4>
+        <ul>
+          <li><a href="#topics">知识卡片</a></li>
+          <li><a href="#compare">术语对照</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">留言互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li>生殖腔结构</li>
+          <li>生殖腔功能</li>
+          <li>生殖腔解剖</li>
+          <li>生殖器官科普</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 生殖腔科普专题 · 内容仅供学习参考</span>
+      <span>更新时间：2026年12月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.elike').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.n, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.efav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var topics = document.querySelectorAll('.topic');
+  var searchInput = document.getElementById('topicSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchNote = document.getElementById('searchNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    topics.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var keyOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q === '' && currentCat === 'all'){
+      searchNote.textContent = '';
+    } else {
+      searchNote.textContent = '当前匹配到 ' + visible + ' 条生殖腔专题内容' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 评论提交 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){
+      showToast('请填写称呼与留言内容');
+      return;
+    }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = name;
+    var p = document.createElement('p');
+    p.textContent = text;
+    li.appendChild(strong);
+    li.appendChild(p);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentForm.reset();
+    showToast('留言已提交，感谢分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
