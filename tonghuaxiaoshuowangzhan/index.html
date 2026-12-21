@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>童话小说网站_在线童话故事阅读平台_儿童文学连载书单</title>
+<meta name="description" content="童话小说网站精选原创与经典童话小说，提供在线阅读、连载追更、主题书单与亲子共读推荐，让孩子在魔法故事中爱阅读。">
+<meta name="keywords" content="童话小说网站,童话故事,儿童文学,在线阅读,童话书单">
+<meta name="author" content="星芽童话馆">
+<meta property="og:title" content="童话小说网站_在线童话故事阅读平台_儿童文学连载书单">
+<meta property="og:description" content="精选原创与经典童话小说，在线阅读、连载追更、主题书单与亲子共读，让每个孩子在魔法故事里爱上阅读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-deep:#26348c;
+  --brand-soft:#859cff;
+  --accent:#e8845a;
+  --accent-soft:#ffd9c6;
+  --ink:#1c2140;
+  --ink-2:#4a5170;
+  --line:#dfe3f2;
+  --bg:#f5f6fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(38,52,140,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:84px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--accent-soft);color:var(--ink);}
+.wrap{width:min(1180px,92%);margin:0 auto;}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eef1ff;
+  font-size:.84rem;
+  padding:.4rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 14px rgba(59,91,219,.35);
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap;}
+.nav-links a{
+  color:var(--ink-2);font-size:.94rem;padding:.5rem .75rem;border-radius:10px;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eef1ff;color:var(--brand-deep);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  width:40px;height:40px;border-radius:12px;cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;transition:.2s;
+}
+.icon-btn:hover{background:#eef1ff;color:var(--brand-deep);border-color:#c8d1f7;}
+#navToggle{display:none;}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(133,156,255,.35),transparent 62%),
+    radial-gradient(700px 420px at 92% 8%,rgba(255,217,198,.55),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f0f3ff 78%);
+  padding:3.4rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:0 4px 12px rgba(38,52,140,.06);
+}
+h1{
+  font-size:clamp(1.85rem,4.2vw,2.85rem);
+  line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{font-size:1.03rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:52ch;}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(59,91,219,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c8d1f7;}
+.btn-ghost:hover{background:#eef1ff;transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;font-size:.88rem;color:var(--ink-2);}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-art{position:relative;}
+.hero-art img{border-radius:24px;box-shadow:0 24px 50px rgba(38,52,140,.22);}
+.badge-float{
+  position:absolute;bottom:-18px;left:-14px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.55rem;max-width:230px;
+}
+.badge-float b{color:var(--brand-deep);}
+
+/* 通用 section */
+section.block{padding:3.2rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.9rem;}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .5rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);
+  background:#fff4ee;border-radius:999px;padding:.2rem .7rem;border:1px solid #fbd9c6;
+}
+h3{font-size:1.08rem;margin:0 0 .45rem;line-height:1.5;}
+
+/* 筛选条 */
+.filter-bar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-field{flex:1 1 240px;display:flex;gap:.45rem;min-width:210px;}
+.search-field input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-size:.92rem;color:var(--ink);background:#fbfcff;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.42rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.filter-hint{font-size:.82rem;color:var(--ink-2);flex-basis:100%;}
+.filter-hint b{color:var(--brand-deep);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(38,52,140,.14);border-color:#c8d1f7;}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1ff;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.card-meta{font-size:.8rem;color:#7b83a4;display:flex;gap:.6rem;flex-wrap:wrap;}
+.card-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.mini{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:9px;padding:.35rem .65rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini:hover{background:#eef1ff;color:var(--brand-deep);border-color:#c8d1f7;}
+.mini.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700;}
+.mini.liked{background:#ffe8dc;border-color:#f6c3a8;color:#b2471c;font-weight:700;}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.2rem 1rem;font-size:.95rem;
+}
+
+/* 特色专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.topic{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  transition:transform .22s;
+}
+.topic:hover{transform:translateY(-4px);}
+.topic::after{
+  content:"";position:absolute;width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(133,156,255,.28),transparent 70%);
+  top:-46px;right:-40px;
+}
+.topic h3{color:var(--brand-deep);}
+.topic p{font-size:.92rem;color:var(--ink-2);margin:.2rem 0 .9rem;}
+.topic ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:var(--ink-2);}
+.topic li{margin-bottom:.3rem;}
+
+/* 文章/资讯 */
+.article-list{display:grid;gap:1.1rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;align-items:center;
+  transition:border-color .2s,transform .2s;
+}
+.article:hover{border-color:#c8d1f7;transform:translateY(-3px);}
+.article img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.article time{font-size:.8rem;color:#7b83a4;display:block;margin-bottom:.2rem;}
+.article h3{margin-bottom:.25rem;}
+.article p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto;display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q span.sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q span.sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-2);}
+
+/* 投稿/CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#5a76f0);
+  color:#f2f4ff;border-radius:26px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 22px 45px rgba(38,52,140,.28);
+}
+.cta h2{color:#fff;font-size:1.6rem;margin:.3rem 0 .6rem;}
+.cta p{color:#d8ddff;margin:0 0 1.2rem;font-size:.96rem;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta .btn-primary:hover{background:#eef1ff;}
+.cta-art img{border-radius:16px;box-shadow:0 16px 34px rgba(0,0,0,.25);}
+
+/* 页脚 */
+footer.site{background:#161a33;color:#b9c0dd;padding:3rem 0 1.6rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site a{color:#b9c0dd;font-size:.9rem;display:block;margin-bottom:.45rem;}
+footer.site a:hover{color:#fff;}
+footer.site p{font-size:.9rem;line-height:1.9;margin:0 0 .8rem;}
+.foot-bottom{
+  border-top:1px solid #2a3054;margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b93b8;
+}
+.keyword-cloud{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem;}
+.keyword-cloud span{
+  font-size:.78rem;border:1px solid #2a3054;border-radius:999px;padding:.12rem .6rem;color:#9aa2c6;
+}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,26,51,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:120;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 28px 60px rgba(22,26,51,.35);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:1.15rem;color:var(--brand-deep);margin:0 0 .6rem;}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem;}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfcff;margin-bottom:.8rem;
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;}
+
+/* Toast + 回顶 */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#161a33;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:150;
+  box-shadow:0 12px 28px rgba(22,26,51,.35);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#backTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:#eef1ff;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .topic-grid{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;padding:2rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  #navToggle{display:grid;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.6rem .9rem 1rem;gap:.15rem;display:none;box-shadow:0 16px 30px rgba(38,52,140,.12);
+  }
+  header.site.open .nav-links{display:flex;}
+  header.site{position:sticky;}
+  .nav{position:relative;}
+  .nav-links a{padding:.7rem .8rem;}
+  .hero{padding:2.4rem 0 2.6rem;}
+  .hero-stats{gap:1.1rem;}
+  .topic-grid{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article img{aspect-ratio:16/9;}
+  .foot-grid{grid-template-columns:1fr;}
+  .badge-float{left:8px;bottom:-14px;max-width:200px;}
+}
+@media (max-width:420px){
+  .hero-cta .btn{flex:1 1 100%;justify-content:center;}
+  .filter-bar{padding:.8rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>星芽童话馆 · 让每个孩子在魔法故事里爱上阅读</span>
+    <span>本期更新：2026 年 12 月 3 日 · 新增连载 12 部</span>
+  </div>
+</div>
+
+<header class="site" id="siteHeader">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="星芽童话馆 首页">
+      <span class="mark" aria-hidden="true">芽</span>童话小说网站
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#books">热门连载</a>
+      <a href="#books">主题书单</a>
+      <a href="#topics">阅读指南</a>
+      <a href="#news">童话快讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#submit">作者投稿</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="展开或收起导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 原创童话 · 亲子共读 · 每日更新</span>
+        <h1 id="heroTitle">童话小说网站：在<em>奇幻故事</em>里，陪孩子长出一颗爱阅读的心</h1>
+        <p class="lead">星芽童话馆是一个专注中文原创与经典童话的在线阅读平台。这里有会讲话的森林、会发光的星图、爱迷路的云朵和守着灯塔的小狐狸。我们按年龄与主题整理童话小说书单，支持在线连载追更、收藏书架与亲子共读笔记，让阅读成为全家人的日常仪式。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#books">开始挑选童话书单</a>
+          <a class="btn btn-ghost" href="#topics">查看分级阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2,480+</strong>部童话小说</div>
+          <div><strong>36</strong>个主题书单</div>
+          <div><strong>12 万</strong>位小读者</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="夜间翻开的一本童话小说，书页在暖光下散发柔和光影" loading="eager" width="900" height="620">
+        <div class="badge-float">
+          <span aria-hidden="true">🌟</span>
+          <span>编辑推荐：本周 <b>7 部</b> 新童话开更，适合 6—10 岁共读</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="books" aria-labelledby="booksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">热门连载与书单</span>
+        <h2 id="booksTitle">今天就来挑一本童话小说</h2>
+        <p>按主题与年龄筛选，快速找到适合孩子的童话故事。每本书都标注适读年龄、篇幅与连载状态，方便家长安排每日 15 分钟的睡前共读时间。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-field">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索童话小说</label>
+          <input id="searchInput" type="search" placeholder="搜索书名、主要角色或主题，如：森林、狐狸、星空" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="主题标签筛选">
+          <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="低年级" aria-pressed="false">低年级</button>
+          <button class="chip" data-cat="中年级" aria-pressed="false">中年级</button>
+          <button class="chip" data-cat="自然与动物" aria-pressed="false">自然与动物</button>
+          <button class="chip" data-cat="勇气成长" aria-pressed="false">勇气成长</button>
+          <button class="chip" data-cat="幻想冒险" aria-pressed="false">幻想冒险</button>
+        </div>
+        <p class="filter-hint" id="filterHint">当前共展示 <b>6</b> 部童话小说</p>
+      </div>
+
+      <div class="grid" id="bookGrid">
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="清晨阳光穿过松林的森林童话小说场景插图" loading="lazy" width="700" height="440">
+            <span class="cat">幻想冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>《会打呼噜的森林邮差》</h3>
+            <p>一只总在送信途中睡着的刺猬，把整片森林的秘密信件送错了地方，却意外促成了一场春季森林音乐会。</p>
+            <div class="card-meta"><span>适读 6—9 岁</span><span>已更 42 章</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-likes="128">♡ 点赞 <b>128</b></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-title="会打呼噜的森林邮差">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="云雾缭绕的山谷小径，适合作为勇气成长类童话小说封面" loading="lazy" width="700" height="440">
+            <span class="cat">勇气成长</span>
+          </div>
+          <div class="card-body">
+            <h3>《灯塔上的小狐狸》</h3>
+            <p>小狐狸阿灯接替爷爷守护海岛灯塔，在暴风雨夜点亮了第一束光，也点亮了自己不再害怕黑暗的勇气。</p>
+            <div class="card-meta"><span>适读 8—11 岁</span><span>已完结</span><span>全 28 章</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-likes="302">♡ 点赞 <b>302</b></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-title="灯塔上的小狐狸">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?auto=format&fit=crop&w=700&q=70" alt="林间溪流与苔藓岩石，用于自然与动物主题童话小说展示" loading="lazy" width="700" height="440">
+            <span class="cat">自然与动物</span>
+          </div>
+          <div class="card-body">
+            <h3>《溪边旅店的青蛙老板》</h3>
+            <p>雨季到来，鱼儿、萤火虫与迷路的候鸟先后住进青蛙的小旅店，每一晚都有一封新的晚安信。</p>
+            <div class="card-meta"><span>适读 5—8 岁</span><span>已更 67 章</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-likes="216">♡ 点赞 <b>216</b></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-title="溪边旅店的青蛙老板">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="夜空银河与星云，用于幻想冒险童话小说的封面图" loading="lazy" width="700" height="440">
+            <span class="cat">幻想冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>《把星星收进口袋的男孩》</h3>
+            <p>男孩小满捡到一枚会发光的纽扣，从此每晚都能走进云上的星图图书馆，去修补一颗走丢的小星星。</p>
+            <div class="card-meta"><span>适读 7—10 岁</span><span>已更 31 章</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-likes="174">♡ 点赞 <b>174</b></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-title="把星星收进口袋的男孩">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=700&q=70" alt="透过窗户洒进来的阳光，用于低年级睡前童话小说介绍" loading="lazy" width="700" height="440">
+            <span class="cat">低年级</span>
+          </div>
+          <div class="card-body">
+            <h3>《云朵裁缝铺的下午茶》</h3>
+            <p>每朵云都想有一件合身的衣裳，裁缝奶奶用风做线、用晚霞做扣子，为它们缝出各自的好天气。</p>
+            <div class="card-meta"><span>适读 4—7 岁</span><span>已完结</span><span>全 18 章</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-likes="263">♡ 点赞 <b>263</b></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-title="云朵裁缝铺的下午茶">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="书架与旧书堆叠场景，用于中年级童话小说阅读推荐" loading="lazy" width="700" height="440">
+            <span class="cat">中年级</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧书店里的时间橡皮》</h3>
+            <p>一支能擦去后悔的橡皮让女孩回到每一个说错话的傍晚，可她渐渐发现，有些遗憾也值得留下。</p>
+            <div class="card-meta"><span>适读 9—12 岁</span><span>已更 39 章</span><span>连载中</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" data-likes="198">♡ 点赞 <b>198</b></button>
+              <button class="mini fav-btn">☆ 收藏</button>
+              <button class="mini copy-btn" data-title="旧书店里的时间橡皮">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="topics" aria-labelledby="topicsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">阅读指南</span>
+        <h2 id="topicsTitle">怎样用童话小说网站，陪孩子读得更久一点</h2>
+        <p>好的童话不是一次性读完就结束的。我们把平台上的阅读工具和推荐逻辑整理成三条实用路径，帮助家长把「随便看看」变成有节奏的共读计划。</p>
+      </div>
+
+      <div class="topic-grid">
+        <article class="topic">
+          <h3>按年龄选书，别急着上难度</h3>
+          <p>童话小说的语言密度和情节强度差别很大。低年级阶段重在节奏与画面感，中年级之后才逐步引入多线索与开放式结局。</p>
+          <ul>
+            <li>4—7 岁：短章节、拟人化角色、每章可独立成篇</li>
+            <li>7—10 岁：出现明确任务线，主角需要做选择</li>
+            <li>9—12 岁：允许灰色人物与伦理讨论，适合读完再聊</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <h3>用「每日一章」代替一口气刷完</h3>
+          <p>连载童话的魅力在于等待。把 15 分钟固定成共读时间，读完后让孩子复述本章最想记住的一句话，比多读三章更有价值。</p>
+          <ul>
+            <li>开启书架收藏，自动记录上次阅读进度</li>
+            <li>每晚一章，周末集中回看并做简单共读笔记</li>
+            <li>章节末尾附「想一想」，作为亲子对话的开头</li>
+          </ul>
+        </article>
+
+        <article class="topic">
+          <h3>从故事出发，延伸到真实世界</h3>
+          <p>我们鼓励把童话小说当成探索入口。读完森林冒险，就一起去公园观察落叶；读完星星图书馆，就在阳台找一次星座。</p>
+          <ul>
+            <li>书单页提供延伸观察小任务，一周一次即可</li>
+            <li>同一主题多本对照阅读，比较角色选择的差异</li>
+            <li>鼓励孩子把续写投稿到平台，获得编辑点评</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">童话快讯</span>
+        <h2 id="newsTitle">平台动态与创作观察</h2>
+        <p>关于童话小说的创作风向、阅读习惯与编辑选稿讨论，我们定期整理成短文，供家长与小读者参考。</p>
+      </div>
+
+      <div class="article-list">
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=400&q=70" alt="夜色下的山峦与静水，作为童话创作观察文章的配图" loading="lazy" width="400" height="300">
+          <div>
+            <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+            <h3>冬季书单上线：把「安静的童话」读给孩子听</h3>
+            <p>冬季的故事往往节奏更慢，我们在本期书单里挑选了 9 部以雪、炉火、迁徙与等待为主题的童话小说，其中 4 部为平台首届「冬日新声」写作者的作品。这些故事的共同点在于：不靠情节反转取胜，而是用小动物一次次的耐心等待，让孩子理解时间的温柔。</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=70" alt="图书馆高大书架与柔和灯光，作为童话小说编辑选稿讨论配图" loading="lazy" width="400" height="300">
+          <div>
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <h3>编辑手记：一份好童话稿子的三个信号</h3>
+            <p>在每天收到的投稿中，编辑最先看的是开头 300 字能否建立一个清楚的世界规则；其次看主角真正想要什么，而不是被安排去做什么；最后看语言是否肯为孩子留白。我们整理了三份典型修改稿，说明如何把「热闹」改成「有回味」的童话小说段落，并附上修改前后的句式对照。</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=400&q=70" alt="书本与桌面文具，作为亲子共读习惯调研文章配图" loading="lazy" width="400" height="300">
+          <div>
+            <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+            <h3>亲子共读小调查：孩子最在意的是谁在讲故事</h3>
+            <p>平台对 1,860 个家庭做了简单问卷，结果显示，超过六成孩子更喜欢家长用「换角色的语气」朗读，而非平铺直叙；同时，有近半数家长表示自己在共读时容易变成提问考校。我们在文中给出了三个更轻松的做法，包括先讲完再聊、允许重复读同一章、以及把故事里的选择权交给孩子。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于这本童话小说网站的常见疑问</h2>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台上的童话小说都是原创的吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>平台内容以中文原创童话为主，同时收录已进入公版领域的经典童话改编文本。每本书页会标注作者、创作年份与是否原创，方便家长判断来源；我们也会在书单里单独给出「原创新声」标签，便于发现新作者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子几岁开始读童话小说比较合适？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>四岁左右就可以从短章节的拟人童话开始亲子共读，重点是听与看画面；六到八岁可尝试独立阅读带任务线的故事；九岁以后适合阅读人物关系更复杂、结局更开放的童话小说，并在读后与成人讨论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保存在哪里？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在未登录状态下，收藏与点赞状态会保存在当前设备的浏览器中，刷新页面后依旧保留；登录账号后，书架内容会同步到云端，换设备也能继续上次的阅读进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向平台投稿自己的童话作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>联系页面底部的投稿入口，填写作品名称与一句话简介即可。编辑会在 15 个工作日内给出首次反馈，未通过也会说明原因；通过的作品将进入排期，并在连载期间收到读者的点赞与评论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="submit">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="tag" style="background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.3);">作者投稿</span>
+          <h2>你也写了一个童话，想讲给更多孩子听吗</h2>
+          <p>童话小说网站长期开放投稿。无论是三章的睡前小故事，还是跨越四季的长篇连载，只要世界规则清楚、语言有温度，我们愿意为它找到读者。投稿前可以准备一份人物小传与前三章样稿，编辑会给出具体修改建议。</p>
+          <button class="btn btn-primary" id="openSubmit">打开投稿入口</button>
+        </div>
+        <div class="cta-art">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="书桌上摊开的稿纸与钢笔，象征童话小说投稿与创作" loading="lazy" width="700" height="500">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>童话小说网站 · 星芽童话馆</h4>
+        <p>我们相信，童话小说不只是写给孩子的故事，也是成年人重新学习看待世界的方式。平台坚持精选中文原创童话，提供在线阅读、主题书单与亲子共读工具，欢迎家长与小读者长期同行。</p>
+        <div class="keyword-cloud" aria-hidden="true">
+          <span>童话小说</span><span>在线阅读</span><span>儿童文学</span><span>睡前故事</span><span>亲子共读</span>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#books">热门连载</a>
+        <a href="#topics">阅读指南</a>
+        <a href="#news">童话快讯</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <a href="#submit">作者投稿</a>
+        <a href="#books">主题书单</a>
+        <a href="#faq">适读年龄说明</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <p>内容更新：每周一、周三、周五<br>编辑反馈：15 个工作日内<br>合作邮箱：hello@xingya-tonghua.example</p>
+        <a href="#top">返回首页</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星芽童话馆 · 童话小说网站</span>
+      <span>让故事陪伴成长，让想象有地方落脚</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投递童话小说稿件</h3>
+    <p>请填写作品名称与一句话简介，编辑会通过邮箱在 15 个工作日内反馈。</p>
+    <label for="subName" style="font-size:.86rem;color:#4a5170;">作品名称</label>
+    <input id="subName" type="text" placeholder="例如：会打呼噜的森林邮差">
+    <label for="subDesc" style="font-size:.86rem;color:#4a5170;">一句话简介</label>
+    <textarea id="subDesc" rows="3" placeholder="故事的主角是谁，他遇到了什么麻烦？"></textarea>
+    <div class="modal-actions">
+      <button class="mini" id="closeModal">稍后再写</button>
+      <button class="btn btn-primary" id="sendSubmit" style="padding:.5rem 1.1rem;font-size:.9rem;">提交稿件</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"童话小说网站",
+  "alternateName":"星芽童话馆",
+  "url":"https://www.xingya-tonghua.example/",
+  "description":"童话小说网站精选原创与经典童话小说，提供在线阅读、连载追更、主题书单与亲子共读推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"星芽童话馆"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"平台上的童话小说都是原创的吗？","acceptedAnswer":{"@type":"Answer","text":"平台内容以中文原创童话为主，同时收录已进入公版领域的经典童话改编文本，每本书页会标注作者、创作年份与是否原创。"}},
+    {"@type":"Question","name":"孩子几岁开始读童话小说比较合适？","acceptedAnswer":{"@type":"Answer","text":"四岁左右可从短章节拟人童话开始亲子共读，六到八岁可独立阅读带任务线的故事，九岁以后适合人物关系更复杂、结局更开放的童话小说。"}},
+    {"@type":"Question","name":"收藏和点赞会保存在哪里？","acceptedAnswer":{"@type":"Answer","text":"未登录状态下保存在当前设备浏览器中，登录账号后会同步到云端，换设备也能继续上次的阅读进度。"}},
+    {"@type":"Question","name":"如何向平台投稿自己的童话作品？","acceptedAnswer":{"@type":"Answer","text":"通过投稿入口填写作品名称与一句话简介，编辑会在 15 个工作日内给出反馈，通过的作品进入排期并连载。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 1. 移动端导航折叠
+  var header = document.getElementById('siteHeader');
+  var toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = header.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  document.querySelectorAll('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      header.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    });
+  });
+
+  // 2. Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 3. 搜索 + 标签筛选
+  var grid = document.getElementById('bookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var currentCat = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var cat = card.querySelector('.cat').textContent.trim();
+      var okCat = (currentCat === '全部') || (cat === currentCat);
+      var okText = (q === '') || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '暂时没有匹配的童话小说，换一个关键词或标签试试看，例如「森林」「狐狸」「星星」。';
+      grid.appendChild(div);
+    }
+    hint.innerHTML = '当前共展示 <b>' + visible + '</b> 部童话小说';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 4. 点赞、收藏、复制
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.contains('liked');
+      var num = liked ? base : base + 1;
+      btn.classList.toggle('liked');
+      btn.innerHTML = (liked ? '♡' : '♥') + ' 点赞 <b>' + num + '</b>';
+      showToast(liked ? '已取消点赞' : '已点赞，感谢喜欢这本童话小说');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入书架，下次可以继续阅读' : '已从书架移除');
+    });
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(e){ reject(e); }
+    });
+  }
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.dataset.title || '';
+      var link = location.origin + location.pathname + '#' + encodeURIComponent(title);
+      copyText(link).then(function(){
+        showToast('已复制《' + title + '》的阅读链接');
+      }).catch(function(){
+        showToast('复制失败，可手动收藏本页链接');
+      });
+    });
+  });
+
+  // 5. FAQ 展开折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-a').style.maxHeight = '0px';
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 6. 投稿弹窗
+  var mask = document.getElementById('modalMask');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeModal');
+  var sendBtn = document.getElementById('sendSubmit');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('subName').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  sendBtn.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var desc = document.getElementById('subDesc').value.trim();
+    if(!name || !desc){
+      showToast('请先填写作品名称和一句话简介');
+      return;
+    }
+    closeModal();
+    document.getElementById('subName').value = '';
+    document.getElementById('subDesc').value = '';
+    showToast('稿件已收到，编辑会尽快反馈');
+  });
+
+  // 7. 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
